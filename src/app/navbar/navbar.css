@@ -1,0 +1,25 @@
+.custom-navbar {
+  background: linear-gradient(90deg, #1f2933, #111827);
+  padding: 0.8rem 1.5rem;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #e5e7eb !important;
+  margin-left: 1rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+.nav-link.active {
+  color: #38bdf8 !important;
+  font-weight: 600;
+  border-bottom: 2px solid #38bdf8;
+}
